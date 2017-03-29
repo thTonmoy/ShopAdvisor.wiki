@@ -1,5 +1,4 @@
 							
-								# JAVA Project Proposal #
 
 Project Name    : ShopAdvisor
 
