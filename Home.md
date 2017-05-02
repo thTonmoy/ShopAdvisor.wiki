@@ -317,7 +317,7 @@ height="4.437250656167979in"}**\
 
 **Sign in & Sign Up GUI:**
 
-![](media/signin.png)
+![](signin.png)
 ![](media/signup.png){width="3.0874168853893265in" height="2.5625in"}
 
 **Customer’s UI:**
