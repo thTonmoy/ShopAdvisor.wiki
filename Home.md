@@ -13,9 +13,9 @@ height="1.9791666666666667in"}
 
 **Submitted by-**
 
-1.  Tanjid Hasan Tonmoy \[Roll: SH – 09\]
+1.  Tanjid Hasan Tonmoy 
 
-2.  Sakib Hasan \[Roll: AE – 63\]
+2.  Sakib Hasan 
 
 **Submitted to –**
 
@@ -317,30 +317,30 @@ height="4.437250656167979in"}**\
 
 **Sign in & Sign Up GUI:**
 
-![](media/image4.png){width="3.01in" height="2.54in"}
-![](media/image5.png){width="3.0874168853893265in" height="2.5625in"}
+![](media/signin.png){width="3.01in" height="2.54in"}
+![](media/signup.png){width="3.0874168853893265in" height="2.5625in"}
 
 **Customer’s UI:**
 
-![](media/image6.png){width="6.5in" height="3.808333333333333in"}
+![](media/buyer.png){width="6.5in" height="3.808333333333333in"}
 
-![](media/image7.png){width="3.0746259842519685in"
+![](media/menu.png){width="3.0746259842519685in"
 height="2.358208661417323in"}
-![](media/image8.PNG){width="2.517684820647419in"
+![](media/wishlisht.PNG){width="2.517684820647419in"
 height="4.074627077865267in"}
 
-![](media/image9.PNG){width="5.119402887139108in"
+![](media/history.PNG){width="5.119402887139108in"
 height="2.980010936132983in"}
 
 **Sellers UI:**
 
-![](media/image10.png){width="6.052174103237095in"
+![](media/saler.png){width="6.052174103237095in"
 height="4.0075251531058615in"}
 
 **Common Ui Component:**
 
 ![](media/image11.png){width="3.0in" height="1.20165791776028in"}
-![](media/image12.PNG){width="3.183857174103237in"
+![](media/signoutwarning.PNG){width="3.183857174103237in"
 height="1.8358202099737533in"}
 
 **Overview and conclusion:**
