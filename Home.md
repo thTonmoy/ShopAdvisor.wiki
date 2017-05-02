@@ -317,30 +317,30 @@ height="4.437250656167979in"}**\
 
 **Sign in & Sign Up GUI:**
 
-![](signin.png)
-![](media/signup.png){width="3.0874168853893265in" height="2.5625in"}
+![](signin.png?raw=true)
+![](media/signup.png?raw=true){width="3.0874168853893265in" height="2.5625in"}
 
 **Customer’s UI:**
 
-![](media/buyer.png){width="6.5in" height="3.808333333333333in"}
+![](media/buyer.png?raw=true){width="6.5in" height="3.808333333333333in"}
 
-![](media/menu.png){width="3.0746259842519685in"
+![](media/menu.png?raw=true){width="3.0746259842519685in"
 height="2.358208661417323in"}
-![](media/wishlisht.png){width="2.517684820647419in"
+![](media/wishlisht.png?raw=true){width="2.517684820647419in"
 height="4.074627077865267in"}
 
-![](media/history.png){width="5.119402887139108in"
+![](media/history.png?raw=true){width="5.119402887139108in"
 height="2.980010936132983in"}
 
 **Sellers UI:**
 
-![](media/saler.png){width="6.052174103237095in"
+![](media/saler.png?raw=true){width="6.052174103237095in"
 height="4.0075251531058615in"}
 
 **Common Ui Component:**
 
-![](media/image11.png){width="3.0in" height="1.20165791776028in"}
-![](media/signoutwarning.PNG){width="3.183857174103237in"
+![](media/image11.png?raw=true){width="3.0in" height="1.20165791776028in"}
+![](media/signoutwarning.PNG?raw=true){width="3.183857174103237in"
 height="1.8358202099737533in"}
 
 **Overview and conclusion:**
